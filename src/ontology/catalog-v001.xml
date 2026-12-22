@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <catalog xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog" prefer="public">
   <group id="odk-managed-catalog" prefer="public">
-    <uri name="https://w3id.org/oeto/ontology/oeto/imports/iao_import.owl" uri="imports/iao_import.owl" />
-    <uri name="https://w3id.org/oeto/ontology/oeto/imports/oeo_import.owl" uri="imports/oeo_import.owl" />
+    <uri name="https://github.com/OpenEnergyPlatform/open-energy-task-ontology/ontology/oeto/imports/iao_import.owl" uri="https://raw.githubusercontent.com/OpenEnergyPlatform/open-energy-task-ontology/refs/heads/production/src/ontology/imports/iao_import.owl" />
+    <uri name="https://github.com/OpenEnergyPlatform/open-energy-task-ontology/ontology/oeto/imports/oeo_import.owl" uri="https://raw.githubusercontent.com/OpenEnergyPlatform/open-energy-task-ontology/refs/heads/production/src/ontology/imports/oeo_import.owl" />
   </group>
 </catalog>

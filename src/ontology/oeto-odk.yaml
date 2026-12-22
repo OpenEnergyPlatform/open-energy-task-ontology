@@ -9,10 +9,10 @@ license: http://creativecommons.org/publicdomain/zero/1.0/ OR https://opensource
 github_org: OpenEnergyPlatform
 repo: open-energy-task-ontology
 git_main_branch: production
-uribase: https://w3id.org/oeto/ontology
+uribase: https://github.com/OpenEnergyPlatform/open-energy-task-ontology/ontology #https://w3id.org/oeto/ontology
 reasoner: HermiT
 components:
-  base_iris: https://w3id.org/oeto/ontology/oeto.owl
+  base_iris: https://github.com/OpenEnergyPlatform/open-energy-task-ontology/ontology/oeto.owl
   create_obo_metadata: false
 release_artefacts:
   - base
