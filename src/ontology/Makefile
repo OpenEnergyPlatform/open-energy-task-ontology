@@ -10,7 +10,7 @@
 # More information: https://github.com/INCATools/ontology-development-kit/
 
 # Fingerprint of the configuration file when this Makefile was last generated
-CONFIG_HASH=                01746e7490a4e36b85c4d803db19a9a107a9f91cce7bc5314eb22919213a52a8
+CONFIG_HASH=                69605a0eff357079887b124ca61d6ab57380983a079ea28d7dec682126e157e2
 
 
 # ----------------------------------------
@@ -19,9 +19,9 @@ CONFIG_HASH=                01746e7490a4e36b85c4d803db19a9a107a9f91cce7bc5314eb2
 # these can be overwritten on the command line
 
 OBOBASE=                    http://purl.obolibrary.org/obo
-URIBASE=                    https://purl.org/oeto/ontology
+URIBASE=                    https://w3id.org/oeto/ontology
 ONT=                        oeto
-ONTBASE=                    https://purl.org/oeto/ontology/oeto
+ONTBASE=                    https://w3id.org/oeto/ontology/oeto
 EDIT_FORMAT=                owl
 SRC =                       $(ONT)-edit.$(EDIT_FORMAT)
 MAKE_FAST=                  $(MAKE) IMP=false PAT=false COMP=false MIR=false
@@ -407,7 +407,7 @@ $(IMPORTDIR)/%_import.owl: $(MIRRORDIR)/%.owl $(IMPORTDIR)/%_terms.txt \
 		 remove $(foreach p, $(ANNOTATION_PROPERTIES), --term $(p)) \
 		        --term-file $(IMPORTDIR)/$*_terms.txt $(T_IMPORTSEED) \
 		        --select complement --select annotation-properties \
-		 odk:normalize --base-iri https://purl.org/oeto/ontology \
+		 odk:normalize --base-iri https://w3id.org/oeto/ontology \
 		               --subset-decls true --synonym-decls true \
 		 repair --merge-axiom-annotations true \
 		 $(ANNOTATE_CONVERT_FILE)
@@ -428,7 +428,7 @@ $(IMPORTDIR)/oeo_import.owl: $(MIRRORDIR)/oeo.owl $(IMPORTDIR)/oeo_terms.txt $(I
 		        --term OMO:0002000 \
 		        --term-file $(IMPORTDIR)/oeo_terms.txt $(T_IMPORTSEED) \
 		        --select complement --select annotation-properties \
-		 odk:normalize --base-iri https://purl.org/oeto/ontology \
+		 odk:normalize --base-iri https://w3id.org/oeto/ontology \
 		               --subset-decls true --synonym-decls true \
 		 repair --merge-axiom-annotations true \
 		 $(ANNOTATE_CONVERT_FILE)
