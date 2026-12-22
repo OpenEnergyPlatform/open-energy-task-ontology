@@ -1,21 +1,19 @@
 ## ontology metadata ##
 id: oeto
-title: Open Energy Tasks Ontology
+title: Open Energy Task Ontology
 description: "TBD."
 contact:  mirjam.stappel [at] uni-osnabrueck [.] de
-license: http://creativecommons.org/publicdomain/zero/1.0/
-license: https://opensource.org/license/mit
+license: http://creativecommons.org/publicdomain/zero/1.0/ OR https://opensource.org/license/mit
 
 ## general ODK Settings ##
 github_org: OpenEnergyPlatform
-repo: open-energy-tasks-ontology
+repo: open-energy-task-ontology
 git_main_branch: production
-uribase: https://purl.org/oeto/ontology 
+uribase: https://w3id.org/oeto/ontology
 reasoner: HermiT
 components:
-  base_iris: https://purl.org/oeto/ontology/oeto.owl
+  base_iris: https://w3id.org/oeto/ontology/oeto.owl
   create_obo_metadata: false
-  dosdp_tools_options: --prefixes=mhpo_prefixes.yaml
 release_artefacts:
   - base
   - full
