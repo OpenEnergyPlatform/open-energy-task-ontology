@@ -12,7 +12,7 @@ Ontology(<https://github.com/OpenEnergyPlatform/open-energy-task-ontology/ontolo
 Import(<https://github.com/OpenEnergyPlatform/open-energy-task-ontology/ontology/oeto/imports/iao_import.owl>)
 Import(<https://github.com/OpenEnergyPlatform/open-energy-task-ontology/ontology/oeto/imports/oeo_import.owl>)
 Annotation(dcterms:description "TBD.")
-Annotation(dcterms:license <https://opensource.org/license/mit>)
+Annotation(dcterms:license <http://creativecommons.org/publicdomain/zero/1.0/ OR https://opensource.org/license/mit>)
 Annotation(dcterms:title "Open Energy Task Ontology")
 
 Declaration(Class(<https://w3id.org/oeto/ontology/OETO_0000000>))
